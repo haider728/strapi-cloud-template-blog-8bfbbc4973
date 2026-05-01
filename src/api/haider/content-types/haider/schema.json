@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "haiders",
+  "info": {
+    "singularName": "haider",
+    "pluralName": "haiders",
+    "displayName": "haider"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

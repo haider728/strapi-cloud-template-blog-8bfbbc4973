@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "danishes",
+  "info": {
+    "singularName": "danish",
+    "pluralName": "danishes",
+    "displayName": "danish"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  }
+}
